@@ -1,0 +1,140 @@
+/* Extra small devices (phones, 600px and down) */
+/* @media only screen and (max-width: 600px) {...}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {...}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (max-width: 768px) {
+    body{
+        font-size: 16px;
+    }
+    section{padding: 30px 0;}
+    .navitems{
+        float: right; 
+        display: inline-block;
+    }
+    .row{
+        flex-direction: column;
+    }
+    h1{
+        font-size: 35px;
+    }
+    h2{
+        font-size: 25px;
+    }
+    .infoAbout{
+        width: 180%;
+    }
+    .span_1_of_4 {
+		width: 48%; 
+	}
+    .meal-showcase li{
+        display: block;
+        width: 50%;
+        float: left;
+    }
+    .span_1_of_2 {
+		width: 100%; 
+	}
+
+    .span_2_of_2 {
+		width: 100%; 
+	}
+    .span_1_of_3 {
+		width: 100%; 
+	}
+    .footer-nav{
+        width: 100%;
+        text-align: center;
+    }
+    .footer-nav li{
+       padding: 0 2vh;
+    }
+
+    .social-media{
+       width: 100%;
+       text-align: center;
+    }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (max-width: 1023px) { */
+
+     .img {
+        margin-top: 2vh;
+        width: auto;
+    }
+
+    .navitems li{
+        font-size: 0;
+    }
+
+    .infoAbout{
+        width: 80%;
+        margin-left: 10%;
+    }
+    body{
+        font-size: 18px;
+    }
+    section{
+        padding: 20px 0;
+    }
+    .section-testimonial{
+        height: auto ;
+    }
+    .footer-nav li{
+        margin-right: 5px;
+    }
+    .city-feature{
+        margin-left: 2%;
+        font-size: 80%;
+    }
+    .section-step{
+        margin-top: auto;
+        margin-bottom: 2vh;
+    }
+    h2{
+        margin-top: 0;
+        padding-top: 0;
+    }
+    .step-box:last-child{
+        margin-top: 20px;
+    }
+    .work-step:last-of-type{
+        margin-bottom: 10px;
+    }
+    .btn-app img{
+        height: 50px;
+        width: 120px;
+        margin-right: 10px;
+        border-radius: 10px;
+        margin-bottom: 20%;
+    }
+    ion-icon{
+        margin: 5px;
+        width: 17px;
+    }
+    .signup-section{
+        font-size: 60%;
+    }
+    .plan-price{
+        font-size: 180%;
+        font-weight: 300;
+    }
+    .contact-form{
+        width: 80%;
+    }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (max-width: 1200px) {
+    .hero-text-box{
+       width: 100%;
+       padding: 0 2%;
+    }
+
+    .row{
+        padding: 0 2%;
+    }
+}

@@ -1,0 +1,4 @@
+template id : template_wi94x3n
+public key: Bot1Ym6PoYuywaEcf
+private key: tYjMrBt3kOhkKf3Fb5Z-a
+Service id: service_sfjbili
